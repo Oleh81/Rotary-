@@ -8,3 +8,6 @@ dist/
 # generated at build from public/uploads
 public/media/up/
 src/data/uploads.json
+
+# graphify — граф кода для Claude, строится на старте сессии
+graphify-out/
